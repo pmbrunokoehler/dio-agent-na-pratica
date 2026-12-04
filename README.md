@@ -101,4 +101,10 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Como foi para você
 
-Gostei bastante de usar o DIO Agent pela primeira vez. O que mais me chamou a atenção foi a capacidade de entender meus objetivos de estudo e carreira e, com base nas formações disponíveis na DIO, me ajudar a montar um plano de estudos mais alinhado ao que realmente busco.
+Eu sou Bruno Koehler, formado em Ciência da Computação, com MBA em Gestão de Projetos e mais de 15 anos de experiência em gerenciamento de projetos de TI em pequenas, médias e grandes empresas de vários setores, desde o agronegócio até fintechs. Atualmente, estou como Head de PMO e Delivery da Dainai, com foco em GovTech. Meu objetivo é orquestrar o uso de inteligência artificial através de pessoas para a construção de soluções para negócios a fim de alcançar resultados concretos.
+
+Quero, com isso, me tornar mais estratégico e focado no negócio, planejando os resultados, validando as respostas e deixando a parte operacional com os agentes de IA.
+
+Gostei bastante de usar o DIO Agent pela primeira vez. O que mais me chamou a atenção foi a capacidade de entender meus objetivos de estudo e carreira e, com base nas formações disponíveis na DIO, me ajudar a montar um plano de estudos mais alinhado ao que realmente busco. O formato do DIO Agent foi ótimo, pois permite validar o conhecimento e corrigir a rota rapidamente.
+
+Meu próximo passo é concluir o planejamento, definindo tarefas, marcos e datas, estabelecendo ritos de acompanhamento semanal e validando o progresso.
