@@ -101,4 +101,4 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Gostei bastante de usar o DIO Agent pela primeira vez. O que mais me chamou a atenção foi a capacidade de entender meus objetivos de estudo e carreira e, com base nas formações disponíveis na DIO, me ajudar a montar um plano de estudos mais alinhado ao que realmente busco.
