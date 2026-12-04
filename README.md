@@ -96,7 +96,8 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="1366" height="720" alt="image" src="https://github.com/user-attachments/assets/6b9233e0-902a-443b-aa9f-12542344e48a" />
+
 
 ### Como foi para você
 
