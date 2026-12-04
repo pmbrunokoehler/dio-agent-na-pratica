@@ -78,7 +78,8 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="1351" height="506" alt="image" src="https://github.com/user-attachments/assets/57f2a02c-3901-4638-a4e6-7a6bc167e21a" />
+
 
 ### Estudar
 
