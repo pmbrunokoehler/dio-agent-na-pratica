@@ -90,7 +90,9 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="1366" height="720" alt="image" src="https://github.com/user-attachments/assets/36b42dde-79e8-41d5-a6ff-393da7391066" />
+<img width="1366" height="720" alt="image" src="https://github.com/user-attachments/assets/b088bde4-ceaa-4228-8fc4-0e64dc351471" />
+
 
 ### Planejar
 
