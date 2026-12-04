@@ -83,7 +83,10 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="1342" height="684" alt="image" src="https://github.com/user-attachments/assets/febf7ec3-fcf4-4c7f-b673-b0c3b2a9852d" />
+
+<img width="1341" height="669" alt="image" src="https://github.com/user-attachments/assets/f9b138af-d453-47e6-994c-f9548e7df8ab" />
+
 
 ### Praticar
 
